@@ -5,7 +5,7 @@
 	to monitor disk free space
     "shma"
     to download "rolevye modeli"
-- to take money from FB;
+- to take money from FB, look at ~/Documents/economics/card_kazakh/instructions/assets_from_FB_p*
 - to look at DB account sums and spending in Israel
 - to look at DB remote banking items
 - to transfer money from DB to FB and to TB, look at commot comission.

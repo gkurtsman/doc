@@ -846,7 +846,9 @@ look at 'initramfs-for-embeddedLinux.txt' file.
 mkisofs -r -R -l -J -L -o mc6901_support-2.0.iso mc6901_support-2.0
 
 11. code conversion:
-iconv -f=<source code> -t<target code> <file> >...
+11.1. iconv -f=<source code> -t<target code> <file> >...
+11.2. for my Ubuntu:
+	iconv -f MS-CYRL// -t UTF-8// 
 
 code in nmsdk sources comments is CP1251 or WINDOWS-1251.
 in messages of asm, nmcpp, etc. it can be:
